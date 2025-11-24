@@ -24,9 +24,9 @@ Desenvolvedor em formação | Estudante de ADS
 
 ## 📊 Estatísticas do GitHub
 
-![Mauricio GitHub stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=dark)
+![Mauricio GitHub stats](https://github-readme-stats.vercel.app/api?username=Olivvv77&show_icons=true&theme=dark)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_AQUI&layout=compact&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Olivvv77&layout=compact&theme=dark)
 
 ---
 
