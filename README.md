@@ -45,5 +45,3 @@ Desenvolvedor em formação | Estudante de ADS
   
 
 ---
-
-⭐ *Obrigado por visitar meu perfil!*
