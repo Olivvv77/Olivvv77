@@ -32,10 +32,6 @@ Desenvolvedor em formação | Estudante de ADS
 
 ## 📌 Projetos Relevantes
 
-- **Projeto 1 – Desenvolvimento de Jogos Simples**  
-  Criação de jogos utilizando **HTML, CSS e JavaScript**.  
-  🔗 *Em breve adicionarei o repositório*
-
 ---
 
 ## 🚀 Sobre Mim
