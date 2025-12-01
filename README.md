@@ -30,10 +30,6 @@ Desenvolvedor em formação | Estudante de ADS
 
 ---
 
-## 📌 Projetos Relevantes
-
----
-
 ## 🚀 Sobre Mim
 - 👨‍💻 Estudante dedicado de programação  
 - 🔍 Buscando sempre evoluir em lógica, linguagens e boas práticas  
