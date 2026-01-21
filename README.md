@@ -3,7 +3,7 @@ Desenvolvedor em formação | Estudante de ADS
 
 🎓 Tenho 19 anos e atualmente estudo **Análise e Desenvolvimento de Sistemas** na  
 **Cruzeiro do Sul (UDF)**.  
-💻 Aspirante a desenvolvedor back-end, entusiasta do low level
+💻 Aspirante a desenvolvedor back-end, entusiasta da linguagem de low level
 ---
 
 ## 🌐 Redes Sociais
